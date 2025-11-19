@@ -1,0 +1,16 @@
+# Next.js 16 Attendance Backend (PKL Management)
+
+Backend for a **PKL attendance and reporting system**, built with **Next.js 16+** and **Supabase**. Handles onboarding, attendance tracking, daily reports, activities, and schedules. All server routes live under `app/api` and communicate with Supabase via the **Service Role** client.
+
+---
+
+##  Requirements
+
+- Node.js **v18+**
+- Supabase project with schema from `schema.sql` (use Supabase SQL editor)
+- Environment variables in `.env.local`:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=<your-url>
+NEXT_PUBLIC_SUPABASE_ANON_KEY=<public-key>
+SUPABASE_SERVICE_ROLE_KEY=<server-key>   # keep server-only
